@@ -182,7 +182,9 @@ class _StudentState extends State<Student> {
                           rollno.text,
                           course.text,
                           context,
-                        );
+                        );name.clear();
+                        rollno.clear();
+                        course.clear();
                       },
                       style: ElevatedButton.styleFrom(
                         minimumSize: Size(300, 60),
